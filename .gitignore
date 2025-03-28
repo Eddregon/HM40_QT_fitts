@@ -1,0 +1,13 @@
+*.pro.user
+*.pro.user.*
+*.qtc
+*.o
+*.obj
+*.so
+*.a
+*.lib
+*.dll
+moc_*
+ui_*
+qrc_*
+CMakeLists.txt.user
